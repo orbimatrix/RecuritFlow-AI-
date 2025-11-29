@@ -1,0 +1,5 @@
+{
+  "name": "RecruitFlow AI",
+  "description": "An RPA-based recruitment platform for SMEs that automates the hiring funnel using advanced Gemini AI models for candidate ranking, market research, and automated engagement.",
+  "requestFramePermissions": []
+}
